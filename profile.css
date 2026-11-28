@@ -33,12 +33,6 @@ body {
   background-color: white;
 }
 
-.profile-img {
-  display: block;
-  margin: 0 auto 15px auto;
-  border: 2px solid black;
-}
-
 .student-name {
   text-align: center;
   color: darkblue;

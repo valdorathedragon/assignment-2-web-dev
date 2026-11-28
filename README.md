@@ -5,7 +5,6 @@
 - `profile.css`
 - `course-info.html`
 - `course.css`
-- `student.jpg`
 - `course.jpg`
 
 ## Output Screenshots
